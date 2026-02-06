@@ -7,7 +7,7 @@ def dashboard():
 
     data_user = [
         {"id": 1, "nama": "Budi", "status": "Aktif", "poin": 85},
-        {"id": 2, "nama": "Santi", "status": "Pending", "poin": 40},
+        {"id": 2, "nama": "Santi", "status": "Pending", "poin": 50},
         {"id": 3, "nama": "Iwan", "status": "Aktif", "poin": 95},
     ]
 
